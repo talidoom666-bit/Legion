@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" role="img" aria-label="LEGION">
+ <rect width="108" height="108" fill="#20242F"/>
+ <rect x="16" y="20" width="76" height="68" rx="8" fill="#2C3240"/>
+ <path fill="#CE997C" d="M32 34h39q7 0 7 7v21q0 7-7 7H46l-14 9v-9q-7 0-7-7V41q0-7 7-7Z"/>
+ <path fill="#20242F" d="M38 44h5v14h13v5H38Z"/>
+ <circle cx="63" cy="54" r="3" fill="#20242F"/>
+ <path fill="#A1ABBC" d="M82 48v15q0 10-9 10H63l13 9v-6q11-1 11-13v-8q0-5-5-7Z"/>
+</svg>

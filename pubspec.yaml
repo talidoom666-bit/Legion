@@ -1,0 +1,22 @@
+name: legion
+description: A local multi-model conversation workspace.
+publish_to: none
+version: 0.2.4+6
+environment:
+  sdk: ^3.10.0
+dependencies:
+  characters: 1.4.1
+  crypto: 3.0.8
+  flutter:
+    sdk: flutter
+  sqflite: 2.4.7
+dev_dependencies:
+  sqflite_common_ffi: 2.4.8
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
